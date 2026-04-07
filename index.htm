@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>موسوعة مكوّدة | الشاملة</title>
+    <style>
+        :root {
+            --primary: #004aad;
+            --accent: #00c2cb;
+            --bg: #f4f7f9;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        header {
+            background: var(--white);
+            padding: 30px 20px;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            border-bottom: 4px solid var(--primary);
+        }
+
+        .logo-container img {
+            width: 180px;
+            height: auto;
+            border-radius: 10px;
+            transition: transform 0.3s;
+        }
+
+        .logo-container img:hover {
+            transform: scale(1.05);
+        }
+
+        .intro-box {
+            max-width: 1000px;
+            margin: 20px auto;
+            display: flex;
+            gap: 20px;
+            padding: 0 20px;
+        }
+
+        .intro-card {
+            flex: 1;
+            background: var(--primary);
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+        }
+
+        .intro-card.alt {
+            background: var(--accent);
+        }
+
+        .main-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 15px;
+            max-width: 1100px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+
+        .card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+            border-bottom: 3px solid transparent;
+            transition: 0.3s;
+            cursor: pointer;
+        }
+
+        .card:hover {
+            border-bottom-color: var(--accent);
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+        }
+
+        .card img {
+            width: 60px;
+            height: 60px;
+            object-fit: contain;
+            margin-bottom: 10px;
+        }
+
+        .card h3 {
+            font-size: 0.95rem;
+            margin: 10px 0 5px;
+            color: var(--primary);
+        }
+
+        .card p {
+            font-size: 0.8rem;
+            color: #666;
+            margin: 0;
+            font-weight: bold;
+        }
+
+        footer {
+            background: #1a1a1a;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            margin-top: 50px;
+        }
+
+        .social-links {
+            margin-top: 15px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 10px 25px;
+            margin: 5px;
+            border-radius: 25px;
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+            font-size: 0.9rem;
+            transition: 0.3s;
+        }
+
+        .btn-gh { background: #333; }
+        .btn-li { background: #0077b5; }
+        .btn:hover { opacity: 0.8; transform: scale(1.05); }
+
+        @media (max-width: 600px) {
+            .intro-box { flex-direction: column; }
+            .main-grid { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="unnamed.jpg" alt="موسوعة مكوّدة" onerror="this.src='https://via.placeholder.com/180x80?text=LOGO'">
+        </div>
+        <p style="font-weight: bold; color: var(--primary);">المعرفة الرقمية المشفرة</p>
+    </header>
+
+    <div class="intro-box">
+        <div class="intro-card">
+            <h3>🌐 ويكيبيديا</h3>
+            <p>المصدر العالمي العام</p>
+        </div>
+        <div class="intro-card alt">
+            <h3>💻 موسوعة مكوّدة</h3>
+            <p>مرجعك التقني المتخصص</p>
+        </div>
+    </div>
+
+    <div class="main-grid">
+        <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/0/04/ChatGPT_logo.svg"><h3>الذكاء الاصطناعي</h3><p>ChatGPT</p></div>
+        <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/e/e5/NASA_logo.svg"><h3>الفضاء</h3><p>وكالة NASA</p></div>
+        <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg"><h3>البرمجة</h3><p>Python</p></div>
+        <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/4/44/Microsoft_logo.svg"><h3>برمجيات</h3><p>Microsoft</p></div>
+        <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/8/80/Wikipedia-logo-v2.svg"><h3>المعرفة</h3><p>Wikipedia</p></div>
+        <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/b/b8/YouTube_Logo_2017.svg"><h3>فيديو</h3><p>YouTube</p></div>
+        <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/9/91/Octicons-mark-github.svg"><h3>تطوير</h3><p>GitHub</p></div>
+        <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/5/5f/Windows_logo_2012.svg"><h3>أنظمة</h3><p>Windows</p></div>
+        <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/e/ee/Logo_of_the_World_Health_Organization.svg"><h3>الصحة</h3><p>منظمة WHO</p></div>
+        <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/7/7a/Shahadah_Vector.svg"><h3>الإسلام</h3><p>القرآن</p></div>
+        <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/8/87/Christian_cross.svg"><h3>المسيحية</h3><p>الإنجيل</p></div>
+        <div class="card"><img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Star_of_David.svg"><h3>اليهودية</h3><p>التوراة</p></div>
+    <div class="card"><img src="img src="https://www.windowspage.de/tipps/komponenten/hyper-v/vmcreate_1.gif"><h3>سند   بكس<h3>ويندوز</p></div>
+    
+    
+    </div>
+
+    <footer>
+        <p>تم التطوير بواسطة <b>محمد مكي</b></p>
+        <div class="social-links">
+            <a href="https://github.com/mohammedmekki2304-rgb" class="btn btn-gh" target="_blank">GitHub</a>
+            <a href="https://www.linkedin.com/in/mohammed-mekki-a871413b4/" class="btn btn-li" target="_blank">LinkedIn</a>
+        </div>
+    </footer>
+
+</body><link rel="manifest" href="manifest.json"><link rel="manifest" href="manifest.json">
+</html><label for="label"></label><link rel="manifest" href="unnamed.jpg">
